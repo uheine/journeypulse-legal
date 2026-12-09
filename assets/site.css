@@ -84,6 +84,7 @@ h1 .pulse-word { color: var(--blue-text); }
 .lead { font-size: clamp(1.1rem, 2vw, 1.3rem); color: var(--text-2); margin-top: 22px; max-width: 34em; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 26px 0 0; padding: 0; list-style: none; color: var(--text-2); font-size: .95rem; }
+.ranking { margin: 18px 0 0; color: var(--text-2); font-size: .95rem; max-width: 40em; }
 .facts li { display: flex; align-items: center; gap: 8px; }
 .facts .icon { color: var(--blue-text); width: 1.05em; height: 1.05em; stroke-width: 2.6; }
 @media (max-width: 480px) { .hero .btn { flex: 1 1 100%; } }
