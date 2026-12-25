@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V2X-Empfänger flashen · JourneyPulse</title>
+<link rel="icon" type="image/png" href="../favicon.png">
+<style>
+body{font:17px/1.55 system-ui,sans-serif;max-width:38rem;margin:0 auto;padding:1.5rem;color-scheme:light dark}
+.warn{border-left:4px solid #e6a100;padding-left:1rem}
+esp-web-install-button{display:block;margin:1.5rem 0}
+</style>
+<script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
+</head>
+<body>
+<h1>V2X-Empfänger flashen</h1>
+<p>Hier spielst du die Firmware „ITS-G5-RX“ direkt aus dem Browser auf ein <b>ESP32-C5</b>-Board (4 MB Flash oder mehr). Du brauchst einen Rechner mit Chrome oder Edge und ein USB-Datenkabel. Safari, iPhone und iPad gehen nicht.</p>
+<p class="warn">Beta. Die Firmware nutzt inoffizielle Funktionen des Funkchips, um 802.11p auf 5,9 GHz zu empfangen. Sie sendet keine V2X-Meldungen, nur Bluetooth zum iPhone. Das Gerät hat keine Zulassung, du nutzt es auf eigene Verantwortung.</p>
+<esp-web-install-button manifest="manifest.json">
+  <button slot="activate">Firmware installieren</button>
+  <span slot="unsupported">Dein Browser kann nicht flashen. Nimm Chrome oder Edge am Rechner.</span>
+  <span slot="not-allowed">Flashen geht nur über HTTPS.</span>
+</esp-web-install-button>
+<ol>
+<li>Board per USB anstecken.</li>
+<li>Auf „Firmware installieren“ tippen und den seriellen Port wählen.</li>
+<li>Nach dem Neustart meldet sich das Board per Bluetooth als <b>ITS</b>. Weiter geht es in der <a href="https://github.com/uheine/journeypulse-legal/wiki/V2X-Empfaenger">Anleitung</a>.</li>
+</ol>
+<h2>English</h2>
+<p>This page flashes the "ITS-G5-RX" firmware onto an <b>ESP32-C5</b> board (4 MB flash or more) using Chrome or Edge on a computer. Beta: it uses unofficial radio functions to receive 802.11p, sends no V2X messages, is not certified, and you use it at your own risk. Then follow the <a href="https://github.com/uheine/journeypulse-legal/wiki/V2X-Receiver">guide</a>.</p>
+<p><a href="its-g5-rx.bin" download>Binary</a> · <a href="LICENSES.txt">Lizenzen / licences</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+<p><small>Der Installationsknopf wird von unpkg.com geladen (ESP Web Tools).</small></p>
+</body>
+</html>

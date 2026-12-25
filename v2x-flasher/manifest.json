@@ -1,0 +1,2 @@
+{"name":"ITS-G5-RX","version":"2026-12-25","new_install_prompt_erase":true,
+ "builds":[{"chipFamily":"ESP32-C5","parts":[{"path":"its-g5-rx.bin","offset":0}]}]}
